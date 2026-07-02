@@ -1,0 +1,120 @@
+{
+    "_readme": [
+        "This file is a fixture for the LIM SCA extractor test suite.",
+        "It is intentionally not consistent with composer.json's content-hash;",
+        "LIM does not validate the hash, only the packages/packages-dev arrays."
+    ],
+    "content-hash": "0000000000000000000000000000000000000000",
+    "packages": [
+        {
+            "name": "apiiro-examples/pub-packagist",
+            "version": "1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/apiiro-examples/pub-packagist.git",
+                "reference": "aaaaaaaa"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://repo.packagist.org/dists/apiiro-examples/pub-packagist/aaa.zip",
+                "reference": "aaaaaaaa",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.1"
+            }
+        },
+        {
+            "name": "apiiro-examples/pub-github-zipball",
+            "version": "1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/apiiro-examples/pub-github-zipball.git",
+                "reference": "bbbbbbbb"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/apiiro-examples/pub-github-zipball/zipball/bbb",
+                "reference": "bbbbbbbb",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.1"
+            }
+        },
+        {
+            "name": "apiiro-examples/pub-github-codeload",
+            "version": "1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/apiiro-examples/pub-github-codeload.git",
+                "reference": "cccccccc"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://codeload.github.com/apiiro-examples/pub-github-codeload/zip/ccc",
+                "reference": "cccccccc",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.1"
+            }
+        },
+        {
+            "name": "apiiro-examples/remote-nexus",
+            "version": "1.0.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://nexus.example.com/repository/composer/remote-nexus.zip",
+                "reference": "dddddddd",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.1"
+            }
+        },
+        {
+            "name": "apiiro-examples/vcs-git",
+            "version": "1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/apiiro-examples/vcs-git.git",
+                "reference": "eeeeeeee"
+            },
+            "require": {
+                "php": "^8.1"
+            }
+        },
+        {
+            "name": "apiiro-examples/no-source",
+            "version": "1.0.0",
+            "require": {
+                "php": "^8.1"
+            }
+        }
+    ],
+    "packages-dev": [
+        {
+            "name": "apiiro-examples/local-path",
+            "version": "1.0.0",
+            "dist": {
+                "type": "path",
+                "url": "../local/local-path",
+                "reference": "ffffffff"
+            },
+            "require": {
+                "php": "^8.1"
+            }
+        }
+    ],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": [],
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.1"
+    },
+    "platform-dev": [],
+    "plugin-api-version": "2.6.0"
+}

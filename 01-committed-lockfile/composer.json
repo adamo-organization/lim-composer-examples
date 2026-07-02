@@ -1,0 +1,18 @@
+{
+    "name": "apiiro-examples/committed-lockfile",
+    "description": "Composer project with a committed composer.lock — exercises VersionResolution=LockFile and every FetchedFrom classification.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "apiiro-examples/pub-packagist": "^1.0",
+        "apiiro-examples/pub-github-zipball": "^1.0",
+        "apiiro-examples/pub-github-codeload": "^1.0",
+        "apiiro-examples/remote-nexus": "^1.0",
+        "apiiro-examples/vcs-git": "^1.0",
+        "apiiro-examples/no-source": "^1.0"
+    },
+    "require-dev": {
+        "apiiro-examples/local-path": "^1.0"
+    }
+}
